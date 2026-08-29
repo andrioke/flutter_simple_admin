@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "253563525325",
+    "project_id": "simpel-60f3e",
+    "storage_bucket": "simpel-60f3e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:253563525325:android:822d0dfaa114640ff67184",
+        "android_client_info": {
+          "package_name": "com.example.simpel_admin"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAg1uBn-KIVkS-ZQmF71yfCDwh_fQuMh-k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
